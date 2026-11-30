@@ -14,6 +14,9 @@ export const Toolbar = styled.div`
   align-items: center;
   gap: ${theme.spacing.md};
   margin-top: ${theme.spacing.md};
+  @media (max-width: 600px) {
+    flex-wrap: wrap;
+  }
 `;
 export const SearchBlock = styled.div`
   display: flex;
@@ -29,6 +32,10 @@ export const SearchBlock = styled.div`
 
   &:focus-within {
     border-color: ${theme.colors.accent};
+  }
+
+  @media (max-width: 600px) {
+    min-width: 0;
   }
 `;
 

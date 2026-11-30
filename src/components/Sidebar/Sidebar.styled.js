@@ -9,6 +9,10 @@ export const SidebarBlock = styled.div`
   border-right: 1px solid ${theme.colors.border};
   padding: ${theme.spacing.lg};
   color: ${theme.colors.text};
+
+  @media (max-width: 600px) {
+    width: 200px;
+  }
 `;
 export const LogoBlock = styled.div`
   padding-bottom: ${theme.spacing.lg};

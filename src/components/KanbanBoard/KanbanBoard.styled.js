@@ -10,4 +10,8 @@ export const KanbanStyled = styled.div`
   padding: ${theme.spacing.lg};
 
   color: ${theme.colors.text};
+
+  @media (max-width: 600px) {
+    overflow-x: auto;
+  }
 `;
